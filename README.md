@@ -4,12 +4,16 @@
 
 <div align="center">
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-[![GitHub_Stars](https://shields.io)](https://github.com)
-[![GitHub Forks](https://shields.io)](https://github.com)
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-[![License: MIT](https://shields.io)](LICENSE)
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<img src="assets/banner.svg" alt="Awesome Cloud Infrastructure (IaaS) Banner" width="100%" />
+
+<br/><br/>
+
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Infrastructure-IAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Infrastructure-IAAS/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Infrastructure-IAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Infrastructure-IAAS/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -75,3 +79,52 @@ Below is a detailed comparison of commercial Cloud Infrastructure-as-a-Service (
 | **[IBM Cloud](https://ibm.com)** | **~$200B+ Public Market Cap** (NYSE: IBM) | 🔵 Enterprise hybrid cloud and regulated-industry IaaS featuring VPC Virtual Servers, Bare Metal, Power Systems, and LinuxONE. | VPC VMs, Dedicated Bare Metal, PowerVS, IBM Cloud Object Storage, Hyper Protect Crypto | **Pay-as-you-go** (VPC VMs from **~$0.03–$0.05/hr**; hourly/monthly bare-metal servers) | **Permanent Free Tier**: **IBM Cloud Lite** always-free services + **$200 in free cloud credits** (30 days) |
 | **[Akamai Connected Cloud (Linode)](https://linode.com)** | **~$13B–$15B+ Public Market Cap** (NASDAQ: AKAM; $900M acquisition) | ⚡ Developer-friendly cloud compute integrated directly with Akamai's planet-scale edge network across 25+ global core compute regions. | Shared/Dedicated CPU VMs, GPU instances, Block/Object Storage, LKE Kubernetes, Cloud Firewall | **$5/month** (Nanode 1 GB RAM, 1 vCPU, 25 GB NVMe SSD, **1 TB bundled outbound transfer**) | **No permanent free tier**; **$100 in free cloud credits** valid for 60 days for new accounts |
 | **[DigitalOcean](https://digitalocean.com)** | **~$3B–$4B+ Public Market Cap** (NYSE: DOCN) | 🌊 Simple, predictable cloud infrastructure built for developers and startups featuring **Droplets**, Spaces S3 storage, and GPU Droplets. | Droplet VMs, NVIDIA H100/RTX GPU Droplets, Volumes Block Storage, Spaces S3, VPC, DOKS | **$4/month** (Basic Droplet: 512 MB RAM, 1 vCPU, 10 GB SSD, 500 GB transfer; $6/mo 1 GB RAM) | **No permanent free tier**; **$200 in free cloud credits** valid for 60 days for new users |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Project | Stars | Category | Description |
+|:---|:---|:---|:---|
+| **[MinIO](https://github.com/minio/minio)** | [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers) | 🗄️ Object Storage | High-performance, S3-compatible distributed object storage built for AI/ML and cloud-native workloads. |
+| **[OpenTofu](https://github.com/opentofu/opentofu)** | [![GitHub stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers) | 🛠️ Infrastructure as Code | Open-source, community-driven Infrastructure-as-Code (IaC) tool forked from Terraform, managed by the Linux Foundation. |
+| **[Firecracker](https://github.com/firecracker-microvm/firecracker)** | [![GitHub stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social&color=white)](https://github.com/firecracker-microvm/firecracker/stargazers) | ⚡ MicroVM Hypervisor | Secure, fast microVMs for serverless computing and multi-tenant container workloads, powering AWS Lambda and Fargate. |
+| **[NetBox](https://github.com/netbox-community/netbox)** | [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers) | 🌐 DCIM & IPAM | The premier open-source source of truth for network automation, IP address management (IPAM), and data-center infrastructure. |
+| **[Ceph](https://github.com/ceph/ceph)** | [![GitHub stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers) | 💾 Distributed Storage | Unified, self-healing distributed object, block, and file storage system designed for exabyte-scale cloud infrastructure. |
+| **[QEMU](https://github.com/qemu/qemu)** | [![GitHub stars](https://img.shields.io/github/stars/qemu/qemu?style=social&color=white)](https://github.com/qemu/qemu/stargazers) | 🖥️ Hypervisor / Emulator | Generic and open-source machine emulator and virtualizer powering KVM-based cloud virtualization stacks. |
+| **[KubeVirt](https://github.com/kubevirt/kubevirt)** | [![GitHub stars](https://img.shields.io/github/stars/kubevirt/kubevirt?style=social&color=white)](https://github.com/kubevirt/kubevirt/stargazers) | ☸️ VM-on-Kubernetes | Virtual Machine Management add-on for Kubernetes, enabling VMs and containers to run side-by-side. |
+| **[Longhorn](https://github.com/longhorn/longhorn)** | [![GitHub stars](https://img.shields.io/github/stars/longhorn/longhorn?style=social&color=white)](https://github.com/longhorn/longhorn/stargazers) | 📦 Block Storage | Cloud-native distributed block storage for Kubernetes built with microservices and NVMe-oF support. |
+| **[Harvester](https://github.com/harvester/harvester)** | [![GitHub stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers) | 🚜 Hyperconverged IaaS | Open-source hyperconverged infrastructure (HCI) solution built on Kubernetes, KubeVirt, and Longhorn. |
+| **[Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor)** | [![GitHub stars](https://img.shields.io/github/stars/cloud-hypervisor/cloud-hypervisor?style=social&color=white)](https://github.com/cloud-hypervisor/cloud-hypervisor/stargazers) | ⚡ VMM | Open-source Virtual Machine Monitor (VMM) written in Rust that runs on top of KVM and MSHV. |
+| **[Incus](https://github.com/lxc/incus)** | [![GitHub stars](https://img.shields.io/github/stars/lxc/incus?style=social&color=white)](https://github.com/lxc/incus/stargazers) | 📦 System Containers & VMs | Modern, secure, and powerful system container and virtual machine manager forked from LXD. |
+| **[MAAS](https://github.com/canonical/maas)** | [![GitHub stars](https://img.shields.io/github/stars/canonical/maas?style=social&color=white)](https://github.com/canonical/maas/stargazers) | 🔧 Bare-Metal Provisioning | Metal as a Service: turns physical servers into an elastic bare-metal cloud with automated PXE/IPMI provisioning. |
+| **[OpenStack](https://github.com/openstack/openstack)** | [![GitHub stars](https://img.shields.io/github/stars/openstack/openstack?style=social&color=white)](https://github.com/openstack/openstack/stargazers) | ☁️ Private Cloud Stack | The industry-standard open-source cloud operating system controlling large pools of compute, storage, and networking. |
+| **[Apache CloudStack](https://github.com/apache/cloudstack)** | [![GitHub stars](https://img.shields.io/github/stars/apache/cloudstack?style=social&color=white)](https://github.com/apache/cloudstack/stargazers) | ☁️ IaaS Orchestration | Turnkey open-source IaaS cloud computing software for creating, managing, and deploying infrastructure cloud services. |
+| **[Tinkerbell](https://github.com/tinkerbell/tink)** | [![GitHub stars](https://img.shields.io/github/stars/tinkerbell/tink?style=social&color=white)](https://github.com/tinkerbell/tink/stargazers) | 🛠️ Bare-Metal Provisioning | CNCF cloud-native bare-metal provisioning engine for automating physical server lifecycles. |
+| **[OpenNebula](https://github.com/OpenNebula/one)** | [![GitHub stars](https://img.shields.io/github/stars/OpenNebula/one?style=social&color=white)](https://github.com/OpenNebula/one/stargazers) | ☁️ Edge & Private Cloud | Open-source cloud & edge computing platform to build and manage enterprise clouds and virtualized data centers. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Infrastructure-IAAS&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Infrastructure-IAAS&Date)
+
+---
+
+## 💖 Support
+
+If you find **Awesome-Cloud-Infrastructure-IAAS** useful, please consider giving it a ⭐ on GitHub and sharing it with the cloud infrastructure community!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are always welcome! Please feel free to submit a Pull Request or open an Issue to suggest new IaaS providers, open-source hypervisors, storage engines, or pricing updates.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free-tier quotas, and market valuations are subject to change by their respective providers. Always verify current terms on the official vendor websites.
