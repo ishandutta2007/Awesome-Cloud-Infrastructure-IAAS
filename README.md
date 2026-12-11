@@ -109,13 +109,17 @@ Below is a detailed comparison of commercial Cloud Infrastructure-as-a-Service (
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Infrastructure-IAAS&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Infrastructure-IAAS&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Infrastructure-IAAS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Infrastructure-IAAS&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find **Awesome-Cloud-Infrastructure-IAAS** useful, please consider giving it a ⭐ on GitHub and sharing it with the cloud infrastructure community!
+Thank you for exploring **Awesome-Cloud-Infrastructure-IAAS**! If you find this repository helpful, please consider:
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** and contributing new IaaS tools or updates
+- 📢 **Sharing** it with your team and the cloud infrastructure community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
